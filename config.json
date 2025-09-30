@@ -1,0 +1,9 @@
+{
+    "database": {
+        "host": "47.116.183.111",
+        "port": "3307",
+        "database": "mqtt_data",
+        "user": "heyun",
+        "password": "hy123456"
+    }
+}
